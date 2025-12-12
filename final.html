@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Muscletech Supplement Shop</h1>
+  <nav>
+    <ul>
+      <li><button class="nav-btn active" data-page="home">Home</button></li>
+      <li><button class="nav-btn" data-page="products">Products</button></li>
+      <li><button class="nav-btn" data-page="checkout">Checkout</button></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section id="home" class="page active">
+
+    <video src="video.mp4" controls width="100%" autoplay muted></video>
+
+    <section class="hero">
+      <h2>Fuel Your Training with Science‑Backed Supplements</h2>
+      <p>
+        Choose from our carefully selected Muscletech products designed to support strength,
+        performance, and recovery for serious lifters and athletes.
+      </p>
+      <button class="btn nav-btn" data-page="products">Shop Featured Items</button>
+    </section>
+
+    <section class="product-grid">
+      <h2>Featured Products</h2>
+      <ul class="cards">
+        <li class="card">
+          <img src="vapor-x5.jpg" alt="Muscletech Vapor X5 pre‑workout container">
+          <h3>Vapor X5 Pre‑Workout</h3>
+          <p class="price">₱1,249.50</p>
+          <p>
+            High‑energy pre‑workout with caffeine, beta‑alanine, and nitric oxide support
+            to boost performance and focus.
+          </p>
+          <button class="btn-link nav-btn" data-page="products">View Details</button>
+        </li>
+
+        <li class="card">
+          <img src="nitro-tech-gold.jpg" alt="Muscletech Nitro‑Tech Whey Gold protein powder">
+          <h3>Nitro‑Tech Whey Gold</h3>
+          <p class="price">₱3,179.00</p>
+          <p>
+            Whey protein isolate and peptides for fast absorption, supporting muscle
+            recovery and lean muscle growth after training.
+          </p>
+          <button class="btn-link nav-btn" data-page="products">View Details</button>
+        </li>
+
+        <li class="card">
+          <img src="platinum-creatine.jpg" alt="Muscletech Platinum 100% Creatine container">
+          <h3>Platinum 100% Creatine</h3>
+          <p class="price">₱1,419.50</p>
+          <p>
+            Pure micronized creatine monohydrate to increase strength, power, and
+            performance in high‑intensity workouts.
+          </p>
+          <button class="btn-link nav-btn" data-page="products">View Details</button>
+        </li>
+      </ul>
+    </section>
+  </section>
+
+  <section id="products" class="page">
+    <section id="vapor" class="product-detail">
+      <h2>Vapor X5 Pre‑Workout</h2>
+      <div class="product-layout">
+        <img src="vapor-x5.jpg" alt="Muscletech Vapor X5 pre‑workout powder">
+        <div>
+          <p>
+            Vapor X5 is a high‑intensity pre‑workout formulated with caffeine,
+            beta‑alanine, taurine, and nitric‑oxide precursors to help increase
+            energy, focus, and muscle pumps before training.
+          </p>
+          <ul>
+            <li>Supports energy, focus, and performance.</li>
+            <li>Contains clinically researched caffeine dose per serving.</li>
+            <li>Includes beta‑alanine to help buffer muscle fatigue.</li>
+          </ul>
+          <p class="price">Estimated Price: ₱1,249.50</p>
+          <button class="btn" onclick="selectProduct('Vapor X5 Pre‑Workout', 1249.50)">Buy Vapor X5</button>
+          <p class="source-note">
+            Source: Muscletech product information and Flipkart listing.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nitro" class="product-detail">
+      <h2>Nitro‑Tech Whey Gold Protein</h2>
+      <div class="product-layout">
+        <img src="nitro-tech-gold.jpg" alt="Muscletech Nitro‑Tech Whey Gold protein powder bag">
+        <div>
+          <p>
+            Nitro‑Tech Whey Gold uses whey protein isolate and peptides, which are
+            rapidly absorbed to support recovery and lean muscle growth after exercise.
+          </p>
+          <ul>
+            <li>High‑quality whey isolate and peptides as primary sources.</li>
+            <li>Provides around 24 g of protein per serving (varies by flavor).</li>
+            <li>Designed to support muscle recovery and strength gains.</li>
+          </ul>
+          <p class="price">Estimated Price: ₱3,179.00</p>
+          <button class="btn" onclick="selectProduct('Nitro‑Tech Whey Gold', 3179.00)">Buy Nitro‑Tech</button>
+          <p class="source-note">
+            Source: Muscletech information and Ubuy product details.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="creatine" class="product-detail">
+      <h2>Platinum 100% Creatine</h2>
+      <div class="product-layout">
+        <img src="platinum-creatine.jpg" alt="Muscletech Platinum 100% Creatine powder">
+        <div>
+          <p>
+            Platinum 100% Creatine delivers micronized creatine monohydrate. Daily use
+            helps increase muscle strength, power, and size when combined with
+            resistance training.
+          </p>
+          <ul>
+            <li>5 g creatine monohydrate per serving.</li>
+            <li>Unflavored powder mixes easily with water or protein shakes.</li>
+            <li>Supports strength, power, and improved training performance.</li>
+          </ul>
+          <p class="price">Estimated Price: ₱1,419.50</p>
+          <button class="btn" onclick="selectProduct('Platinum 100% Creatine', 1419.50)">Buy Creatine</button>
+          <p class="source-note">
+            Source: Muscletech information and iHerb product listing.
+          </p>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <section id="checkout" class="page">
+    <section class="checkout-section">
+      <h2>Checkout</h2>
+      <p>
+        Please review your order and fill out the form to complete your purchase.
+        This is a sample checkout page for educational purposes only.
+      </p>
+
+      <form action="#" method="post" class="checkout-form" onsubmit="handleSubmit(event)">
+        <fieldset>
+          <legend>Order Summary</legend>
+          <label for="item-select">Selected Item:</label>
+          <input type="text" id="item-select" name="item" readonly>
+
+          <label for="item-price">Price:</label>
+          <input type="text" id="item-price" name="price" readonly>
+
+          <label for="quantity">Quantity:</label>
+          <input type="number" id="quantity" name="quantity" value="1" min="1">
+
+          <p class="note">
+            Prices are approximate and based on listings from Flipkart, Ubuy, and iHerb.
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Customer Information</legend>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" required>
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="address">Shipping Address:</label>
+          <textarea id="address" name="address" rows="3" required></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Payment Details</legend>
+          <label for="card-name">Name on Card:</label>
+          <input type="text" id="card-name" name="card-name" required>
+
+          <label for="card-number">Card Number:</label>
+          <input type="text" id="card-number" name="card-number" maxlength="19" placeholder="1234 5678 9012 3456" required>
+
+          <label for="exp">Expiry Date (MM/YY):</label>
+          <input type="text" id="exp" name="exp" placeholder="12/28" required>
+
+          <label for="cvv">CVV:</label>
+          <input type="password" id="cvv" name="cvv" maxlength="4" required>
+        </fieldset>
+
+        <button type="submit" class="btn">Place Order</button>
+      </form>
+    </section>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    Information based on official Muscletech and retailer product descriptions
+    (Flipkart, Ubuy, iHerb).
+  </p>
+  <p>&copy; 2025 Muscletech Supplement Shop. Student project.</p>
+</footer>
+
+<script>
+  const navButtons = document.querySelectorAll('.nav-btn');
+  const pages = document.querySelectorAll('.page');
+
+  navButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const pageName = button.getAttribute('data-page');
+      pages.forEach(page => page.classList.remove('active'));
+      document.getElementById(pageName).classList.add('active');
+      navButtons.forEach(btn => btn.classList.remove('active'));
+      button.classList.add('active');
+    });
+  });
+
+  function selectProduct(productName, price) {
+    document.getElementById('item-select').value = productName;
+    document.getElementById('item-price').value = '₱' + price.toFixed(2);
+    const checkoutBtn = document.querySelector('[data-page="checkout"]');
+    checkoutBtn.click();
+  }
+
+  function handleSubmit(event) {
+    event.preventDefault();
+    alert('Order placed successfully! (This is a demo page.)');
+    document.querySelector('form').reset();
+    document.getElementById('item-select').value = '';
+    document.getElementById('item-price').value = '';
+  }
+</script>
+
+</body>
+</html>
